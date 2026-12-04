@@ -1,0 +1,1427 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>🫒Zitouna</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+ <link rel="stylesheet" href="bootstrap.css">
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+ <link rel="stylesheet" href="style.css">
+</head>
+  <body>
+    <div class="alert alert-info alert-dismissible fade show" role="alert">
+  <strong> 🫒 Récolte 2026 :</strong> c’est bientôt ! Rendez-vous début novembre pour la nouvelle campagne.
+  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+    <!-- navbar -->
+   <nav class="navbar sticky-top navbar-expand-lg ">
+    
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">🫒Zitouna</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link  text-decoration-underline  " aria-current="page" href="index.html ">Acceuile</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="histoire.html">Notre histoire </a>
+          
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link " href="visites.html  "> Visites & ateliers</a>
+    <li class="nav-item">
+          <a class="nav-link " href="devis.php " >Demande de devis </a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success btn-olive1" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav> 
+
+<!-- hero plein ecran-->
+ <header class="hero d-flex align-items-center justify-content-center text-center text-white px-3">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h1 class="hero-title display-3 fw-bold mb-3">L’huile d’olive, du verger à votre table</h1>
+          <p class="lead mb-4">Cultivée, récoltée et pressée à la main sur notre domaine familial.</p>
+          <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+            <a href="#" class="btn btn-olive btn-lg rounded-pill px-4">Découvrir nos huiles</a>
+            <a href="#" class="btn btn-outline-light btn-lg rounded-pill px-4">Réserver une visite</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header><br>
+  <div class="toast align-items-center" role="alert" aria-live="assertive" aria-atomic="true">
+  <div class="d-flex">
+    <div class="toast-body">
+      Hello, world! This is a toast message.
+    </div>
+    <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+  </div>
+</div>
+<!--bandeau de chiffres cles-->
+<section class="key-figures" aria-label="Chiffres clés">
+  <div class="key-figure">
+    <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor"
+         stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/>
+    </svg>
+    <span class="key-figure__number">42</span>
+    <span class="key-figure__label">producteurs</span>
+  </div>
+
+  <div class="key-figure">
+    <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor"
+         stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/>
+    </svg>
+    <span class="key-figure__number">180 t</span>
+    <span class="key-figure__label">par an</span>
+  </div>
+
+  <div class="key-figure">
+    <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor"
+         stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="9"/><path d="M3 12h18"/>
+      <path d="M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>
+    </svg>
+    <span class="key-figure__number">12</span>
+    <span class="key-figure__label">pays</span>
+  </div>
+
+  <div class="key-figure">
+    <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor"
+         stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 21V10l8-6 8 6v11"/><path d="M9 21v-6h6v6"/><path d="M2 21h20"/>
+    </svg>
+    <span class="key-figure__number">1</span>
+    <span class="key-figure__label">moulin</span>
+  </div>
+</section>
+<!--nos engagements-->
+<section class="container py-5" aria-labelledby="engagements-title">
+    <h2 id="engagements-title" class="text-center mb-5">Nos engagements</h2>
+
+    <div class="row g-4">
+
+      <div class="col-12 col-md-4">
+        <article class="card engagement-card h-100 text-center border-0 shadow-sm">
+          <div class="card-body p-4">
+            <i class="bi bi-tree fs-1 engagement-icon d-block mb-3"></i>
+            <h3 class="h5 card-title">Agriculture raisonnée</h3>
+            <p class="card-text">Des vergers cultivés dans le respect des sols, de l’eau et de la biodiversité.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <article class="card engagement-card h-100 text-center border-0 shadow-sm">
+          <div class="card-body p-4">
+            <i class="bi bi-award fs-1 engagement-icon d-block mb-3"></i>
+            <h3 class="h5 card-title">Qualité contrôlée</h3>
+            <p class="card-text">Une première pression à froid, des analyses à chaque lot, une traçabilité complète.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <article class="card engagement-card h-100 text-center border-0 shadow-sm">
+          <div class="card-body p-4">
+            <i class="bi bi-geo-alt fs-1 engagement-icon d-block mb-3"></i>
+            <h3 class="h5 card-title">Engagement local</h3>
+            <p class="card-text">Un travail main dans la main avec les producteurs de la région, rémunérés équitablement.</p>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+<!--produits phares -->
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="Huiles d’olive - Les AOP françaises - Conseils - Que Choisir Ensemble.jpg" class="d-block w-100" alt="boit zitouna">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Huile vierge extra</h5>
+        <p>Pressée à froid dès la récolte, fruitée et équilibrée, idéale en assaisonnement.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="skyler-ewing-3vvZCdI6fuw-unsplash.jpg" class="d-block w-100" alt="Oil">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Huile bio</h5>
+        <p>Issue de vergers certifiés biologiques, au goût franc et délicatement poivré.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="antonio-molin-4C25CSqK2PI-unsplash.jpg" class="d-block w-100" alt="bol oil">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Olives vertes</h5>
+        <p>Cueillies à la main et conservées en saumure naturelle, croquantes et savoureuses.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="louis-hansel-fJxJDKAQU9c-unsplash.jpg" class="d-block w-100" alt="bol oil">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Tapenade</h5>
+        <p>Une recette traditionnelle d’olives noires, de câpres et d’huile d’olive, à tartiner.</p>
+      </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!--recolte en image-->
+
+<section class="container my-5">
+
+    <h2 class="text-center mb-4">
+        La récolte en images
+    </h2>
+
+    <div class="galerie">
+
+        <!-- Grande image -->
+        <figure class="photo photo1">
+            <img src="reoclet.jpg" alt="Récolte des olives">
+            <figcaption>La récolte des olives</figcaption>
+        </figure>
+
+        <!-- Image 2 -->
+        <figure class="photo photo2">
+            <img src="freche olivier.jpg" alt="Les olives fraîches">
+            <figcaption>Les olives fraîches</figcaption>
+        </figure>
+
+        <!-- Image 3 -->
+        <figure class="photo photo3">
+            <img src="moulin olivier.jpg" alt="Travail au moulin">
+            <figcaption>Le travail au moulin</figcaption>
+        </figure>
+
+        <!-- Image 4 -->
+        <figure class="photo photo4">
+            <img src="production.jpg" alt="Production d'huile">
+            <figcaption>Production d'huile d'olive</figcaption>
+        </figure>
+
+    </div>
+
+</section>
+<section class="container my-5">
+
+    <h2 class="text-center mb-5">Témoignages</h2>
+
+    <div class="row g-4">
+
+        <!-- Témoignage 1 -->
+        <div class="col-md-4">
+            <blockquote class="temoignage h-100 p-4 shadow rounded">
+                <p>
+                    Une expérience magnifique !
+                    La qualité des olives et l'accueil
+                    étaient exceptionnels.
+                </p>
+
+                <footer class="blockquote-footer mt-3">
+                    <cite>Amira Ben Ali</cite>
+                </footer>
+            </blockquote>
+        </div>
+
+        <!-- Témoignage 2 -->
+        <div class="col-md-4">
+            <blockquote class="temoignage h-100 p-4 shadow rounded">
+                <p>
+                    J'ai beaucoup apprécié la visite
+                    du moulin et la découverte
+                    de la fabrication de l'huile.
+                </p>
+
+                <footer class="blockquote-footer mt-3">
+                    <cite>Mohamed Trabelsi</cite>
+                </footer>
+            </blockquote>
+        </div>
+
+        <!-- Témoignage 3 -->
+        <div class="col-md-4">
+            <blockquote class="temoignage h-100 p-4 shadow rounded">
+                <p>
+                    Un séjour agréable au cœur
+                    de la nature. Je recommande
+                    vivement cette expérience !
+                </p>
+
+                <footer class="blockquote-footer mt-3">
+                    <cite>Sarah Mansouri</cite>
+                </footer>
+            </blockquote>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container my-5">
+
+    <div class="cta text-center p-5 rounded-4">
+
+        <h2 class="mb-3">
+            Envie de vivre une expérience unique ?
+        </h2>
+
+        <p class="mb-4">
+            Découvrez nos offres et profitez d'un séjour
+            exceptionnel au cœur de notre domaine.
+        </p>
+
+        <a href="#contact" class="btn btn-light btn-lg">
+            Demander un devis
+        </a>
+
+    </div>
+
+</section>
+
+<section class="container my-5">
+
+    <h2 class="text-center mb-4">Bienvenue dans notre domaine</h2>
+
+    <div class="introduction">
+
+        <p>
+            Découvrez notre domaine oléicole, un lieu
+            exceptionnel où la tradition et la nature
+            se rencontrent. Nous vous invitons à explorer
+            notre moulin et à découvrir les secrets de
+            fabrication de notre huile d'olive.
+        </p>
+
+        <p>
+            Depuis plusieurs générations, nous préservons
+            un savoir-faire traditionnel pour produire
+            une huile d'olive de qualité. Notre domaine
+            vous propose des visites, des ateliers de
+            dégustation et des séjours au cœur de la nature.
+        </p>
+
+        <p>
+            Venez partager avec nous une expérience
+            authentique et découvrir la richesse de
+            notre patrimoine agricole.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="container my-5">
+
+    <h2 class="text-center mb-5">Notre histoire</h2>
+
+    <ol class="timeline">
+
+        <li class="timeline-item">
+            <div class="timeline-content">
+                <time datetime="1987">1987</time>
+                <h4>La création du domaine</h4>
+                <p>Création de notre domaine oléicole et début de notre aventure.</p>
+            </div>
+        </li>
+
+        <li class="timeline-item">
+            <div class="timeline-content">
+                <time datetime="1995">1995</time>
+                <h4>Développement du moulin</h4>
+                <p>Modernisation des équipements et amélioration de la production.</p>
+            </div>
+        </li>
+
+        <li class="timeline-item">
+            <div class="timeline-content">
+                <time datetime="2005">2005</time>
+                <h4>Nouvelle génération</h4>
+                <p>Transmission du savoir-faire à une nouvelle génération.</p>
+            </div>
+        </li>
+
+        <li class="timeline-item">
+            <div class="timeline-content">
+                <time datetime="2012">2012</time>
+                <h4>Expansion du domaine</h4>
+                <p>Extension des oliveraies et développement de nos activités.</p>
+            </div>
+        </li>
+
+        <li class="timeline-item">
+            <div class="timeline-content">
+                <time datetime="2020">2020</time>
+                <h4>Innovation et qualité</h4>
+                <p>Adoption de nouvelles techniques pour améliorer la qualité.</p>
+            </div>
+        </li>
+
+        <li class="timeline-item">
+            <div class="timeline-content">
+                <time datetime="2026">2026</time>
+                <h4>Un avenir prometteur</h4>
+                <p>Développement de nouvelles expériences touristiques autour de l'huile d'olive.</p>
+            </div>
+        </li>
+
+    </ol>
+
+</section>
+
+
+<section class="container my-5">
+
+    <h2 class="text-center mb-4">Le fondateur</h2>
+
+    <div class="fondateur">
+
+        <img src="fondateur.jpg"
+             alt="Portrait du fondateur"
+             class="portrait">
+
+        <p>
+            Notre domaine a été fondé en 1987 par un passionné
+            d'agriculture et de culture oléicole.
+
+            Depuis sa création, il a consacré son temps et ses
+            efforts au développement de la production d'huile
+            d'olive de qualité.
+
+            Grâce à son expérience et à son savoir-faire,
+            il a transmis sa passion aux générations suivantes.
+
+            Aujourd'hui, notre domaine continue de préserver
+            les traditions tout en adoptant des techniques modernes.
+        </p>
+
+    </div>
+
+</section>
+
+
+<button 
+  type="button" 
+  class="btn btn-danger btn-floating" 
+  id="btn-back-to-top"
+>
+  <i class="fas fa-arrow-up"></i> 
+  <!-- Ou une icône Bootstrap Icons : <i class="bi bi-arrow-up"></i> -->
+</button>
+<a href="#" class="btn btn-olive rounded-circle position-fixed bottom-0 end-0 m-3" aria-label="Retour en haut">↑</a>
+ <section class="container py-5" aria-labelledby="labels-title">
+  <h2 id="labels-title" class="text-center mb-5">Labels et certifications</h2>
+
+  <ul class="labels list-unstyled">
+    <li>
+      <svg viewBox="0 0 100 100" role="img" alt="Agriculture biologique">
+        <circle cx="50" cy="50" r="46" fill="#4c9a2a"/>
+        <text x="50" y="58" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" font-family="sans-serif">BIO</text>
+      </svg>
+      <span>Agriculture biologique</span>
+    </li>
+    <li>
+      <svg viewBox="0 0 100 100" role="img" alt="Appellation d’origine protégée">
+        <circle cx="50" cy="50" r="46" fill="#c0392b"/>
+        <text x="50" y="58" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" font-family="sans-serif">AOP</text>
+      </svg>
+      <span>Origine protégée</span>
+    </li>
+    <li>
+      <svg viewBox="0 0 100 100" role="img" alt="Norme ISO 22000">
+        <circle cx="50" cy="50" r="46" fill="#1f5fa8"/>
+        <text x="50" y="58" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" font-family="sans-serif">ISO</text>
+      </svg>
+      <span>Sécurité alimentaire</span>
+    </li>
+    <li>
+      <svg viewBox="0 0 100 100" role="img" alt="Conseil oléicole international">
+        <circle cx="50" cy="50" r="46" fill="#d4a017"/>
+        <text x="50" y="58" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" font-family="sans-serif">COI</text>
+      </svg>
+      <span>Qualité olive</span>
+    </li>
+  </ul>
+</section>
+<section class="container py-5" aria-labelledby="produits-title">
+  <h2 id="produits-title" class="text-center mb-4">Nos huiles</h2>
+
+  <!-- الأزرار -->
+  <div class="filters d-flex flex-wrap justify-content-center gap-2 mb-4" role="group" aria-label="Filtrer les huiles">
+    <button type="button" class="btn btn-outline-success" data-filter="all" aria-pressed="true">Toutes</button>
+    <button type="button" class="btn btn-outline-success" data-filter="fruite-vert" aria-pressed="false">Fruité vert</button>
+    <button type="button" class="btn btn-outline-success" data-filter="fruite-mur" aria-pressed="false">Fruité mûr</button>
+    <button type="button" class="btn btn-outline-success" data-filter="aromatisee" aria-pressed="false">Aromatisées</button>
+    <button type="button" class="btn btn-outline-success" data-filter="bio" aria-pressed="false">Bio</button>
+  </div>
+
+  <!-- رسالة لقارئات الشاشة -->
+  <p id="resultat" class="visually-hidden" aria-live="polite"></p>
+<!-- أزرار الفلترة (من الكود اللي فات) تتحط هنا -->
+
+  
+    
+<div class="container my-4">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+
+    <div class="col">
+      <div class="card h-100">
+      <img src="afiyetolsun.jpg" class="card-img-top" alt="Bouteille d’huile">
+        
+        <div class="card-body">
+          <h3 class="h5 card-title">Fruité vert</h3>
+          <p class="card-text text-muted mb-2">500 ml</p>
+          <span class="badge text-bg-success mb-3">Bio</span>
+          <button type="button" class="btn btn-success w-100 btn-add-devis"
+                  data-nom="Fruité vert 500 ml">Ajouter au devis</button>
+        </div>
+        <button type="button" class="btn btn-outline-success w-100 mb-2"
+        data-bs-toggle="modal" data-bs-target="#fiche1">
+  Fiche détail
+</button>
+<div class="modal fade" id="fiche1" tabindex="-1" aria-labelledby="fiche1-titre" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="fiche1-titre">Fruité vert – 500 ml</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+      </div>
+
+      <div class="modal-body">
+        <h3 class="h6 text-uppercase text-muted mb-3">Fiche technique</h3>
+        <dl class="row mb-0">
+          <h6 class="col-sm-5">Contenance</h6>
+          <p class="col-sm-7">500 ml</p>
+
+          <h6 class="col-sm-5">Variété d’olive</h6>
+          <p class="col-sm-7">Chemlali</p>
+
+          <h6 class="col-sm-5">Acidité</h6>
+          <p class="col-sm-7">0,3 %</p>
+
+          <h6 class="col-sm-5">Origine</h6>
+          <p class="col-sm-7">Tunisie</p>
+
+          <h6 class="col-sm-5">Période de récolte</h6>
+          <p class="col-sm-7">Octobre – novembre</p>
+
+          <h6 class="col-sm-5">Extraction</h6>
+          <p class="col-sm-7">Première pression à froid</p>
+
+          <h6 class="col-sm-5">Conservation</h6>
+          <p class="col-sm-7">À l’abri de la lumière et de la chaleur</p>
+        </dl>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+    
+    <!--2produit-->
+    
+
+    <div class="col">
+      <div class="card h-100">
+      <img src="afiyetolsun.jpg" class="card-img-top" alt="Bouteille d’huile">
+        
+        <div class="card-body">
+          <h3 class="h5 card-title">Fruité vert</h3>
+          <p class="card-text text-muted mb-2">500 ml</p>
+          <span class="badge text-bg-success mb-3">Bio</span>
+          <button type="button" class="btn btn-success w-100 btn-add-devis"
+                  data-nom="Fruité vert 500 ml">Ajouter au devis</button>
+        </div>
+        <button type="button" class="btn btn-outline-success w-100 mb-2"
+        data-bs-toggle="modal" data-bs-target="#fiche1">
+  Fiche détail
+</button>
+<div class="modal fade" id="fiche1" tabindex="-1" aria-labelledby="fiche1-titre" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="fiche1-titre">Fruité vert – 500 ml</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+      </div>
+
+      <div class="modal-body">
+        <h3 class="h6 text-uppercase text-muted mb-3">Fiche technique</h3>
+        <dl class="row mb-0">
+          <h6 class="col-sm-5">Contenance</h6>
+          <p class="col-sm-7">500 ml</p>
+
+          <h6 class="col-sm-5">Variété d’olive</h6>
+          <p class="col-sm-7">Chemlali</p>
+
+          <h6 class="col-sm-5">Acidité</h6>
+          <p class="col-sm-7">0,3 %</p>
+
+          <h6 class="col-sm-5">Origine</h6>
+          <p class="col-sm-7">Tunisie</p>
+
+          <h6 class="col-sm-5">Période de récolte</h6>
+          <p class="col-sm-7">Octobre – novembre</p>
+
+          <h6 class="col-sm-5">Extraction</h6>
+          <p class="col-sm-7">Première pression à froid</p>
+
+          <h6 class="col-sm-5">Conservation</h6>
+          <p class="col-sm-7">À l’abri de la lumière et de la chaleur</p>
+        </dl>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+    <!--3produit-->
+    
+    <div class="col">
+      <div class="card h-100">
+      <img src="afiyetolsun.jpg" class="card-img-top" alt="Bouteille d’huile">
+        
+        <div class="card-body">
+          <h3 class="h5 card-title">Fruité vert</h3>
+          <p class="card-text text-muted mb-2">500 ml</p>
+          <span class="badge text-bg-success mb-3">Bio</span>
+          <button type="button" class="btn btn-success w-100 btn-add-devis"
+                  data-nom="Fruité vert 500 ml">Ajouter au devis</button>
+        </div>
+        <button type="button" class="btn btn-outline-success w-100 mb-2"
+        data-bs-toggle="modal" data-bs-target="#fiche1">
+  Fiche détail
+</button>
+<div class="modal fade" id="fiche1" tabindex="-1" aria-labelledby="fiche1-titre" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="fiche1-titre">Fruité vert – 500 ml</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+      </div>
+
+      <div class="modal-body">
+        <h3 class="h6 text-uppercase text-muted mb-3">Fiche technique</h3>
+        <dl class="row mb-0">
+          <h6 class="col-sm-5">Contenance</h6>
+          <p class="col-sm-7">500 ml</p>
+
+          <h6 class="col-sm-5">Variété d’olive</h6>
+          <p class="col-sm-7">Chemlali</p>
+
+          <h6 class="col-sm-5">Acidité</h6>
+          <p class="col-sm-7">0,3 %</p>
+
+          <h6 class="col-sm-5">Origine</h6>
+          <p class="col-sm-7">Tunisie</p>
+
+          <h6 class="col-sm-5">Période de récolte</h6>
+          <p class="col-sm-7">Octobre – novembre</p>
+
+          <h6 class="col-sm-5">Extraction</h6>
+          <p class="col-sm-7">Première pression à froid</p>
+
+          <h6 class="col-sm-5">Conservation</h6>
+          <p class="col-sm-7">À l’abri de la lumière et de la chaleur</p>
+        </dl>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+    <!--4produit-->
+
+    <div class="col">
+      <div class="card h-100">
+      <img src="afiyetolsun.jpg" class="card-img-top" alt="Bouteille d’huile">
+        
+        <div class="card-body">
+          <h3 class="h5 card-title">Fruité vert</h3>
+          <p class="card-text text-muted mb-2">500 ml</p>
+          <span class="badge text-bg-success mb-3">Bio</span>
+          <button type="button" class="btn btn-success w-100 btn-add-devis"
+                  data-nom="Fruité vert 500 ml">Ajouter au devis</button>
+        </div>
+        <button type="button" class="btn btn-outline-success w-100 mb-2"
+        data-bs-toggle="modal" data-bs-target="#fiche1">
+  Fiche détail
+</button>
+<div class="modal fade" id="fiche1" tabindex="-1" aria-labelledby="fiche1-titre" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="fiche1-titre">Fruité vert – 500 ml</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+      </div>
+
+      <div class="modal-body">
+        <h3 class="h6 text-uppercase text-muted mb-3">Fiche technique</h3>
+        <dl class="row mb-0">
+          <h6 class="col-sm-5">Contenance</h6>
+          <p class="col-sm-7">500 ml</p>
+
+          <h6 class="col-sm-5">Variété d’olive</h6>
+          <p class="col-sm-7">Chemlali</p>
+
+          <h6 class="col-sm-5">Acidité</h6>
+          <p class="col-sm-7">0,3 %</p>
+
+          <h6 class="col-sm-5">Origine</h6>
+          <p class="col-sm-7">Tunisie</p>
+
+          <h6 class="col-sm-5">Période de récolte</h6>
+          <p class="col-sm-7">Octobre – novembre</p>
+
+          <h6 class="col-sm-5">Extraction</h6>
+          <p class="col-sm-7">Première pression à froid</p>
+
+          <h6 class="col-sm-5">Conservation</h6>
+          <p class="col-sm-7">À l’abri de la lumière et de la chaleur</p>
+        </dl>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+
+    <!--5produit-->
+    <div class="col">
+      <div class="card h-100">
+      <img src="afiyetolsun.jpg" class="card-img-top" alt="Bouteille d’huile">
+        
+        <div class="card-body">
+          <h3 class="h5 card-title">Fruité vert</h3>
+          <p class="card-text text-muted mb-2">500 ml</p>
+          <span class="badge text-bg-success mb-3">Bio</span>
+          <button type="button" class="btn btn-success w-100 btn-add-devis"
+                  data-nom="Fruité vert 500 ml">Ajouter au devis</button>
+        </div>
+        <button type="button" class="btn btn-outline-success w-100 mb-2"
+        data-bs-toggle="modal" data-bs-target="#fiche1">
+  Fiche détail
+</button>
+<div class="modal fade" id="fiche1" tabindex="-1" aria-labelledby="fiche1-titre" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="fiche1-titre">Fruité vert – 500 ml</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+      </div>
+
+      <div class="modal-body">
+        <h3 class="h6 text-uppercase text-muted mb-3">Fiche technique</h3>
+        <dl class="row mb-0">
+          <h6 class="col-sm-5">Contenance</h6>
+          <p class="col-sm-7">500 ml</p>
+
+          <h6 class="col-sm-5">Variété d’olive</h6>
+          <p class="col-sm-7">Chemlali</p>
+
+          <h6 class="col-sm-5">Acidité</h6>
+          <p class="col-sm-7">0,3 %</p>
+
+          <h6 class="col-sm-5">Origine</h6>
+          <p class="col-sm-7">Tunisie</p>
+
+          <h6 class="col-sm-5">Période de récolte</h6>
+          <p class="col-sm-7">Octobre – novembre</p>
+
+          <h6 class="col-sm-5">Extraction</h6>
+          <p class="col-sm-7">Première pression à froid</p>
+
+          <h6 class="col-sm-5">Conservation</h6>
+          <p class="col-sm-7">À l’abri de la lumière et de la chaleur</p>
+        </dl>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+
+<!--6produit-->    
+    <div class="col">
+      <div class="card h-100">
+      <img src="afiyetolsun.jpg" class="card-img-top" alt="Bouteille d’huile">
+        
+        <div class="card-body">
+          <h3 class="h5 card-title">Fruité vert</h3>
+          <p class="card-text text-muted mb-2">500 ml</p>
+          <span class="badge text-bg-success mb-3">Bio</span>
+          <button type="button" class="btn btn-success w-100 btn-add-devis"
+                  data-nom="Fruité vert 500 ml">Ajouter au devis</button>
+        </div>
+        <button type="button" class="btn btn-outline-success w-100 mb-2"
+        data-bs-toggle="modal" data-bs-target="#fiche1">
+  Fiche détail
+</button>
+<div class="modal fade" id="fiche1" tabindex="-1" aria-labelledby="fiche1-titre" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="fiche1-titre">Fruité vert – 500 ml</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+      </div>
+
+      <div class="modal-body">
+        <h3 class="h6 text-uppercase text-muted mb-3">Fiche technique</h3>
+        <dl class="row mb-0">
+          <h6 class="col-sm-5">Contenance</h6>
+          <p class="col-sm-7">500 ml</p>
+
+          <h6 class="col-sm-5">Variété d’olive</h6>
+          <p class="col-sm-7">Chemlali</p>
+
+          <h6 class="col-sm-5">Acidité</h6>
+          <p class="col-sm-7">0,3 %</p>
+
+          <h6 class="col-sm-5">Origine</h6>
+          <p class="col-sm-7">Tunisie</p>
+
+          <h6 class="col-sm-5">Période de récolte</h6>
+          <p class="col-sm-7">Octobre – novembre</p>
+
+          <h6 class="col-sm-5">Extraction</h6>
+          <p class="col-sm-7">Première pression à froid</p>
+
+          <h6 class="col-sm-5">Conservation</h6>
+          <p class="col-sm-7">À l’abri de la lumière et de la chaleur</p>
+        </dl>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+
+    <!--7produit-->
+    <div class="col">
+      <div class="card h-100">
+      <img src="afiyetolsun.jpg" class="card-img-top" alt="Bouteille d’huile">
+        
+        <div class="card-body">
+          <h3 class="h5 card-title">Fruité vert</h3>
+          <p class="card-text text-muted mb-2">500 ml</p>
+          <span class="badge text-bg-success mb-3">Bio</span>
+          <button type="button" class="btn btn-success w-100 btn-add-devis"
+                  data-nom="Fruité vert 500 ml">Ajouter au devis</button>
+        </div>
+        <button type="button" class="btn btn-outline-success w-100 mb-2"
+        data-bs-toggle="modal" data-bs-target="#fiche1">
+  Fiche détail
+</button>
+<div class="modal fade" id="fiche1" tabindex="-1" aria-labelledby="fiche1-titre" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="fiche1-titre">Fruité vert – 500 ml</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+      </div>
+
+      <div class="modal-body">
+        <h3 class="h6 text-uppercase text-muted mb-3">Fiche technique</h3>
+        <dl class="row mb-0">
+          <h6 class="col-sm-5">Contenance</h6>
+          <p class="col-sm-7">500 ml</p>
+
+          <h6 class="col-sm-5">Variété d’olive</h6>
+          <p class="col-sm-7">Chemlali</p>
+
+          <h6 class="col-sm-5">Acidité</h6>
+          <p class="col-sm-7">0,3 %</p>
+
+          <h6 class="col-sm-5">Origine</h6>
+          <p class="col-sm-7">Tunisie</p>
+
+          <h6 class="col-sm-5">Période de récolte</h6>
+          <p class="col-sm-7">Octobre – novembre</p>
+
+          <h6 class="col-sm-5">Extraction</h6>
+          <p class="col-sm-7">Première pression à froid</p>
+
+          <h6 class="col-sm-5">Conservation</h6>
+          <p class="col-sm-7">À l’abri de la lumière et de la chaleur</p>
+        </dl>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+
+    <!--8produit-->
+    <div class="col">
+      <div class="card h-100">
+      <img src="afiyetolsun.jpg" class="card-img-top" alt="Bouteille d’huile">
+        
+        <div class="card-body">
+          <h3 class="h5 card-title">Fruité vert</h3>
+          <p class="card-text text-muted mb-2">500 ml</p>
+          <span class="badge text-bg-success mb-3">Bio</span>
+          <button type="button" class="btn btn-success w-100 btn-add-devis"
+                  data-nom="Fruité vert 500 ml">Ajouter au devis</button>
+        </div>
+        <button type="button" class="btn btn-outline-success w-100 mb-2"
+        data-bs-toggle="modal" data-bs-target="#fiche1">
+  Fiche détail
+</button>
+<div class="modal fade" id="fiche1" tabindex="-1" aria-labelledby="fiche1-titre" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="fiche1-titre">Fruité vert – 500 ml</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+      </div>
+
+      <div class="modal-body">
+        <h3 class="h6 text-uppercase text-muted mb-3">Fiche technique</h3>
+        <dl class="row mb-0">
+          <h6 class="col-sm-5">Contenance</h6>
+          <p class="col-sm-7">500 ml</p>
+
+          <h6 class="col-sm-5">Variété d’olive</h6>
+          <p class="col-sm-7">Chemlali</p>
+
+          <h6 class="col-sm-5">Acidité</h6>
+          <p class="col-sm-7">0,3 %</p>
+
+          <h6 class="col-sm-5">Origine</h6>
+          <p class="col-sm-7">Tunisie</p>
+
+          <h6 class="col-sm-5">Période de récolte</h6>
+          <p class="col-sm-7">Octobre – novembre</p>
+
+          <h6 class="col-sm-5">Extraction</h6>
+          <p class="col-sm-7">Première pression à froid</p>
+
+          <h6 class="col-sm-5">Conservation</h6>
+          <p class="col-sm-7">À l’abri de la lumière et de la chaleur</p>
+        </dl>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+      </div>
+      
+
+    </div>
+  </div>
+</div>
+      </div>
+
+      
+    </div>
+   
+<nav aria-label="Navigation des pages">
+    <ul class="pagination justify-content-center">
+
+        <li class="page-item active">
+            <a class="page-link" href="#">1</a>
+        </li>
+
+        <li class="page-item">
+            <a class="page-link" href="#">2</a>
+        </li>
+
+    </ul>
+</nav>
+
+   
+<div class="table-responsive w-100">
+    <table class="table table-bordered table-striped text-center align-middle">
+
+        <caption class="caption-top">
+            Tableau comparatif des caractéristiques des huiles
+        </caption>
+
+        <thead class="table-dark">
+            <tr>
+                <th rowspan="2" scope="col">Catégories de produits</th>
+                <th colspan="3" scope="colgroup">Caractéristiques chimiques</th>
+            </tr>
+            <tr>
+                <th scope="col">Acidité (%)</th>
+                <th scope="col">Indice de peroxyde</th>
+                <th scope="col">Absorbance UV</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th rowspan="2" scope="rowgroup">Huile d'olive vierge</th>
+                <td>0,5</td>
+                <td>10</td>
+                <td>1,5</td>
+            </tr>
+            <tr>
+                <td>0,7</td>
+                <td>12</td>
+                <td>1,8</td>
+            </tr>
+
+            <tr>
+                <th rowspan="2" scope="rowgroup">Huile d'olive raffinée</th>
+                <td>0,2</td>
+                <td>5</td>
+                <td>0,8</td>
+            </tr>
+            <tr>
+                <td>0,3</td>
+                <td>6</td>
+                <td>0,9</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="4">
+                    <strong>Légende des normes :</strong>
+                    Acidité ≤ 0,8 % pour l'huile d'olive extra vierge.
+                </td>
+            </tr>
+        </tfoot>
+
+    </table>
+</div class="g-4">
+
+<!--carte visite--->
+
+  
+    <h2 class="text-center mb-5">Nos offres</h2>
+
+    <div class=" row-cols-1 ">
+
+        <!-- Offre 1 -->
+        
+            <div class="card h-100%  shadow">
+                <img src="moulin.jpg" class="card-img-top" alt="Visite du moulin">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Visite du moulin</h5>
+                    <p class="card-text">
+                        Découvrez notre moulin traditionnel et les étapes
+                        de fabrication de l'huile d'olive.
+                    </p>
+
+                    <h4 class="text-success mt-auto">15 DT</h4>
+                    <a href="#" class="btn btn-outline-success mt-3">
+                        Réserver
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Offre 2 : Mise en avant -->
+        <div class="col">
+            <div class="card h-100% shadow border-success position-relative overflow-hidden">
+
+                <div class="ruban">Populaire</div>
+
+                <img src="degustation.jpg" class="card-img-top" alt="Atelier dégustation">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Atelier dégustation</h5>
+                    <p class="card-text">
+                        Participez à un atelier pour découvrir et déguster
+                        différentes variétés d'huile d'olive.
+                    </p>
+
+                    <h4 class="text-success mt-auto">25 DT</h4>
+                    <a href="#" class="btn btn-success mt-3">
+                        Réserver
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Offre 3 -->
+        <div class="col">
+            <div class="card h-100% shadow">
+                <img src="recolte.jpg" class="card-img-top" alt="Séjour récolte">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Séjour récolte</h5>
+                    <p class="card-text">
+                        Vivez une expérience authentique en participant
+                        à la récolte des olives.
+                    </p>
+
+                    <h4 class="text-success mt-auto">80 DT</h4>
+                    <a href="#" class="btn btn-outline-success mt-3">
+                        Réserver
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="container my-5">
+
+    <h2 class="text-center mb-4">Agenda des événements</h2>
+
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+
+        <!-- Evenement 1 -->
+        <div class="col">
+            <div class="card h-100 shadow p-3 h-event">
+
+                <time class="dt-start text-success"
+                      datetime="2026-12-10">
+                    10 Décembre 2026
+                </time>
+
+                <h3 class="p-name mt-2">
+                    Visite du moulin
+                </h3>
+
+                <p class="p-location">
+                    Lieu : Moulin traditionnel de Nabeul
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Evenement 2 -->
+        <div class="col">
+            <div class="card h-100 shadow p-3 h-event">
+
+                <time class="dt-start text-success"
+                      datetime="2026-12-15">
+                    15 Décembre 2026
+                </time>
+
+                <h3 class="p-name mt-2">
+                    Atelier de dégustation
+                </h3>
+
+                <p class="p-location">
+                    Lieu : Salle de dégustation
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Evenement 3 -->
+        <div class="col">
+            <div class="card h-100 shadow p-3 h-event">
+
+                <time class="dt-start text-success"
+                      datetime="2026-12-20">
+                    20 Décembre 2026
+                </time>
+
+                <h3 class="p-name mt-2">
+                    Journée de récolte
+                </h3>
+
+                <p class="p-location">
+                    Lieu : Oliveraie de Nabeul
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Evenement 4 -->
+        <div class="col">
+            <div class="card h-100 shadow p-3 h-event">
+
+                <time class="dt-start text-success"
+                      datetime="2026-12-25">
+                    25 Décembre 2026
+                </time>
+
+                <h3 class="p-name mt-2">
+                    Fête de l'huile d'olive
+                </h3>
+
+                <p class="p-location">
+                    Lieu : Centre culturel
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Evenement 5 -->
+        <div class="col">
+            <div class="card h-100 shadow p-3 h-event">
+
+                <time class="dt-start text-success"
+                      datetime="2026-12-30">
+                    30 Décembre 2026
+                </time>
+
+                <h3 class="p-name mt-2">
+                    Découverte des produits locaux
+                </h3>
+
+                <p class="p-location">
+                    Lieu : Espace d'exposition
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<section class="container my-5">
+
+    <h2 class="text-center mb-4">Questions fréquentes (FAQ)</h2>
+
+    <div class="faq">
+
+        <!-- Question 1 -->
+        <details class="faq-item mb-3">
+            <summary>
+                Comment visiter le moulin ?
+                <span class="chevron">⌄</span>
+            </summary>
+
+            <p class="mt-3">
+                Vous pouvez réserver votre visite directement sur notre site.
+            </p>
+        </details>
+
+        <!-- Question 2 -->
+        <details class="faq-item mb-3">
+            <summary>
+                Quels sont les horaires d'ouverture ?
+                <span class="chevron">⌄</span>
+            </summary>
+
+            <p class="mt-3">
+                Le moulin est ouvert tous les jours de 8h à 17h.
+            </p>
+        </details>
+
+        <!-- Question 3 -->
+        <details class="faq-item mb-3">
+            <summary>
+                Peut-on participer à la récolte ?
+                <span class="chevron">⌄</span>
+            </summary>
+
+            <p class="mt-3">
+                Oui, nous proposons des séjours pour participer à la récolte des olives.
+            </p>
+        </details>
+
+        <!-- Question 4 -->
+        <details class="faq-item mb-3">
+            <summary>
+                Comment réserver un atelier de dégustation ?
+                <span class="chevron">⌄</span>
+            </summary>
+
+            <p class="mt-3">
+                Vous pouvez réserver en remplissant notre formulaire de contact.
+            </p>
+        </details>
+
+    </div>
+
+</section>
+<section class="container my-5">
+
+    <h2 class="text-center mb-4">Nous trouver</h2>
+
+    <div class="card shadow">
+
+        <div class="card-body">
+
+            <h5 class="card-title">Notre emplacement</h5>
+
+            <p>
+                Retrouvez notre moulin grâce à la carte ci-dessous.
+            </p>
+
+            <div class="ratio ratio-16x9">
+
+                <iframe
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=10.7%2C36.4%2C10.8%2C36.5&layer=mapnik"
+                    title="Carte d'accès à notre moulin"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+            <a href="https://www.openstreetmap.org/"
+               target="_blank"
+               class="btn btn-success mt-3">
+                Voir la carte
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container my-5">
+    <div class="card shadow p-4">
+        <h2 class="mb-3">Nos coordonnées</h2>
+
+        <address class="h-card">
+
+            <h4 class="p-name">Moulin d'huile d'olive</h4>
+
+            <p class="p-adr">
+                Adresse : <span class="p-locality">Nabeul</span>,
+                Tunisie
+            </p>
+
+            <p>
+                Téléphone :
+                <a class="u-tel" href="tel:+21612345678">
+                    +216 12 345 678
+                </a>
+            </p>
+
+            <p>
+                Email :
+                <a class="u-email" href="mailto:contact@moulin.tn">
+                    contact@moulin.tn
+                </a>
+            </p>
+
+        </address>
+    </div>
+</section>
+
+<section class="container my-5">
+    <div class="card shadow p-4">
+
+        <h2 class="mb-4">Contactez-nous</h2>
+
+        <form action="test.php" method="GET">
+
+            <!-- Nom -->
+            <div class="mb-3">
+                <label for="nom" class="form-label">Votre nom</label>
+                <input type="text" class="form-control"
+                       id="nom" name="nom"
+                       placeholder="Entrez votre nom" required>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+                <label for="email" class="form-label">Votre email</label>
+                <input type="email" class="form-control"
+                       id="email" name="email"
+                       placeholder="exemple@email.com" required>
+            </div>
+
+            <!-- Message -->
+            <div class="mb-3">
+                <label for="message" class="form-label">Votre message</label>
+                <textarea class="form-control"
+                          id="message" name="message"
+                          rows="4"
+                          placeholder="Écrivez votre message..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-success">
+                Envoyer
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<section class="container my-5">
+    <div class="card shadow p-4">
+
+        <h2 class="mb-4">Nos horaires d'ouverture</h2>
+
+        <dl class="horaires">
+
+            <dt>Lundi - Vendredi</dt>
+            <dd>08:00 - 17:00</dd>
+
+            <dt>Samedi</dt>
+            <dd>08:00 - 13:00</dd>
+
+            <dt>Dimanche</dt>
+            <dd>Fermé</dd>
+
+        </dl>
+
+    </div>
+</section>
+
+
+
+ 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

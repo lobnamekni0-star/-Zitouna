@@ -1,0 +1,41 @@
+.labels {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.labels li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.labels svg {
+  width: 90px;
+  height: 90px;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+/* عند المرور بالماوس: ترجع الألوان */
+.labels li:hover svg {
+  filter: grayscale(0);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .labels svg { transition: none; }
+}
+/* الزر النشط: يتلوّن حسب aria-pressed */
+.filters .btn[aria-pressed="true"] {
+  background-color: #5f7027;
+  border-color: #5f7027;
+  color: #fff;
+}

@@ -1,0 +1,436 @@
+
+.navbar{
+    background-color:#5f7027 ;
+ background: #4b5a1f;
+}
+
+
+.btn-olive1{
+    color: #808000;
+    border-color: #808000;
+    --bs-btn-color: #fff;
+  --bs-btn-bg: #5f7027;
+  --bs-btn-border-color: #5f7027;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #4b5a1f;
+  --bs-btn-hover-border-color: #4b5a1f;
+  --bs-btn-active-bg: #4b5a1f;
+  --bs-btn-active-border-color: #4b5a1f;
+}
+.hero {
+  height: 100svh;
+  min-height: 560px;
+  background-image:
+    linear-gradient(rgba(20, 30, 10, 0.55), rgba(20, 30, 10, 0.35)),
+    url("foret.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-title {
+  animation: titleIn 0.8s ease-out both;
+}
+
+.btn-olive {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #5f7027;
+  --bs-btn-border-color: #5f7027;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #4b5a1f;
+  --bs-btn-hover-border-color: #4b5a1f;
+  --bs-btn-active-bg: #4b5a1f;
+  --bs-btn-active-border-color: #4b5a1f;
+}
+
+@keyframes titleIn {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-title { animation: none; }
+}
+#btn-back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: none; /* Masqué par défaut */
+  z-index: 1000;
+}
+html { scroll-behavior: smooth; }
+.key-figures {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 2rem;
+  padding: 3rem 1rem;
+  background-color: #f4f1e6;
+  color: #2b3a12;
+}
+
+.key-figure {
+  flex: 1 1 200px;          /* ينقص لين 200px، وبعدها ينزل لسطر ثاني */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.35rem;
+}
+
+.key-figure svg { color: #5f7027; }
+
+.key-figure__number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.key-figure__label {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.engagement-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .engagement-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.18) !important;
+    }
+    .engagement-icon { color: #5f7027; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .engagement-card { transition: none; }
+      .engagement-card:hover { transform: none; }
+    }
+   /* الصور: ارتفاع محدد، تتقص من غير ما تتشوه */
+#carouselExampleCaptions .carousel-item img {
+  height:100vh;
+ object-fit: cover;
+ 
+}
+
+/* النص: يبان حتى في الموبايل (يعوّض d-none) */
+#carouselExampleCaptions .carousel-caption {
+  display: block !important;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 4rem 12% 3rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
+}
+
+/* العنوان كبير */
+#carouselExampleCaptions .carousel-caption h5 {
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+}
+
+/* الوصف أكبر */
+#carouselExampleCaptions .carousel-caption p {
+  font-size: clamp(1rem, 1.8vw, 1.4rem);
+  margin-bottom: 0;
+}
+.intro {
+  column-count: 2;
+  column-gap: 3rem;
+  text-align: justify;
+  hyphens: auto;
+  line-height: 1.7;
+}
+
+/* عمود واحد تحت 768px */
+@media (max-width: 767.98px) {
+  .intro { column-count: 1; }
+}
+
+/* أول سطر بـ petites capitales (الفقرة الأولى فقط) */
+.intro p:first-child::first-line {
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+}
+
+/* lettrine (الفقرة الأولى فقط) */
+.intro p:first-child::first-letter {
+  float: left;
+  font-size: 3.5rem;
+  line-height: 0.85;
+  padding-right: 0.5rem;
+  font-weight: 700;
+  color: #5f7027;
+}
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+/* الخط العمودي في الوسط */
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 3px;
+  background-color: #9fb34a;
+  transform: translateX(-50%);
+}
+
+.timeline li {
+  position: relative;
+  width: 50%;
+  padding: 0 2.5rem 2.5rem;
+  box-sizing: border-box;
+}
+
+/* النقطة على الخط */
+.timeline li::after {
+  content: "";
+  position: absolute;
+  top: 0.35rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #5f7027;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 2px #9fb34a;
+}
+
+/* الفردي: يسار */
+.timeline li:nth-child(odd) {
+  left: 0;
+  text-align: right;
+}
+.timeline li:nth-child(odd)::after { right: -8px; }
+
+/* الزوجي: يمين */
+.timeline li:nth-child(even) {
+  left: 50%;
+}
+.timeline li:nth-child(even)::after { left: -8px; }
+
+.timeline time {
+  display: inline-block;
+  margin-bottom: 0.25rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #5f7027;
+}
+
+
+@media (max-width: 767.98px) {
+  .timeline::before { left: 8px; }
+
+  .timeline li,
+  .timeline li:nth-child(odd),
+  .timeline li:nth-child(even) {
+    left: 0;
+    width: 100%;
+    padding: 0 0 2rem 2.5rem;
+    text-align: left;
+  }
+
+  .timeline li:nth-child(odd)::after,
+  .timeline li:nth-child(even)::after {
+    left: 0;
+    right: auto;
+  }
+}
+/* الصورة عائمة على اليسار */
+.founder__photo {
+  float: left;
+  width: 220px;
+  max-width: 40%;
+  margin: 0 1.5rem 1rem 0;
+  border-radius: 0.5rem;
+}
+
+/* الحل 1: clearfix بـ ::after */
+.founder::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* الحل 2 (أبسط، حديث): display: flow-root
+.founder { display: flow-root; }
+*/
+@media (max-width: 575.98px) {
+  .founder__photo {
+    float: none;
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto 1rem;
+  }
+}
+.labels {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.labels li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.labels svg {
+  width: 90px;
+  height: 90px;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+/* عند المرور بالماوس: ترجع الألوان */
+.labels li:hover svg {
+  filter: grayscale(0);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .labels svg { transition: none; }
+}
+/* الزر النشط: يتلوّن حسب aria-pressed */
+.filters .btn[aria-pressed="true"] {
+  background-color: #5f7027;
+  border-color: #5f7027;
+  color: #fff;
+}
+
+/* Deux colonnes */
+.introduction {
+    column-count: 2;
+    column-gap: 40px;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* Lettrine sur la première lettre */
+.introduction p:first-child::first-letter {
+    font-size: 55px;
+    font-weight: bold;
+    color: #65783d;
+    float: left;
+    margin-right: 8px;
+    line-height: 1;
+}
+
+/* Première ligne en petites capitales */
+.introduction p:first-child::first-line {
+    font-variant: small-caps;
+}
+
+/* Responsive : une seule colonne */
+@media (max-width: 767px) {
+    .introduction {
+        column-count: 1;
+    }
+}
+
+/* Image flottante */
+.portrait {
+    width: 220px;
+    height: 250px;
+    object-fit: cover;
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+/* Conteneur avec clearfix */
+.fondateur::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Texte */
+.fondateur p {
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* Galerie */
+.galerie {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 220px);
+
+    grid-template-areas:
+        "grande petite1 petite2"
+        "grande petite3 petite3";
+
+    gap: 15px;
+}
+
+/* Images */
+.photo {
+    position: relative;
+    overflow: hidden;
+    margin: 0;
+    border-radius: 12px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Légendes */
+.photo figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    text-align: center;
+}
+
+/* Placement des images */
+.photo1 {
+    grid-area: grande;
+}
+
+.photo2 {
+    grid-area: petite1;
+}
+
+.photo3 {
+    grid-area: petite2;
+}
+
+.photo4 {
+    grid-area: petite3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .galerie {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(4, 180px);
+
+        grid-template-areas:
+            "grande grande"
+            "grande grande"
+            "petite1 petite2"
+            "petite3 petite3";
+    }
+}
